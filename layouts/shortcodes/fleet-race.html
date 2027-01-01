@@ -1,0 +1,41 @@
+{{- /* {{< fleet-race >}} : live races. The simulator is assets/fleet-race/race.wasm, the page's code assets/js/fleet-race/. */ -}}
+{{- $sim := resources.Get "fleet-race/race.wasm" | fingerprint -}}
+{{- $js := resources.Get "js/fleet-race/main.js" | js.Build (dict "minify" (not hugo.IsServer) "target" "esnext") -}}
+{{- if not hugo.IsServer }}{{ $js = $js | fingerprint }}{{ end -}}
+<section class="race" id="race" aria-label="Live fleet race" data-sim="{{ $sim.RelPermalink }}">
+  <form class="race-bar" id="race-setup">
+    <label>Wind
+      <select id="race-wind"><option value="light">Light</option><option value="moderate">Moderate</option><option value="heavy">Heavy</option></select>
+    </label>
+    <label class="race-long">Course
+      <select id="race-course">
+        <option value="W2">Windward-leeward (trained on)</option>
+        <option value="W2+offset+skew=6">Offset mark, angled line</option>
+        <option value="T2">Triangle</option>
+        <option value="M2+offset">M course, offset mark</option>
+      </select>
+    </label>
+    <button type="submit">New race</button>
+    <button type="button" id="race-link">Copy link</button>
+  </form>
+  <div class="race-main">
+    <div class="race-stage">
+      <canvas id="race-water" role="img" aria-label="Boats racing on the water, seen from above. The list of boats shows each one's place."></canvas>
+      <p class="race-clock" id="race-clock"></p>
+      <p class="race-key"><span>Wind</span> <span id="race-lo"></span> <i></i> <span id="race-hi"></span></p>
+      <p class="race-wait" id="race-wait">Loading the simulator…</p>
+    </div>
+    <div class="race-bar race-replay">
+      <button type="button" id="race-play">Play</button>
+      <input type="range" id="race-seek" min="-180" max="0" step="1" value="-45" aria-label="Race time">
+      <label>Speed
+        <select id="race-speed"><option value="1">1×</option><option value="5">5×</option><option value="15" selected>15×</option><option value="40">40×</option></select>
+      </label>
+      <label>Camera <select id="race-view"></select></label>
+    </div>
+    <ol class="race-board" id="race-board" aria-label="Boats"></ol>
+  </div>
+  <p class="race-note" id="race-note" role="status"></p>
+  <noscript><p>The live race needs JavaScript.</p></noscript>
+</section>
+<script type="module" src="{{ $js.RelPermalink }}"{{ with $js.Data.Integrity }} integrity="{{ . }}" crossorigin="anonymous"{{ end }}></script>

@@ -264,3 +264,41 @@ dialog::backdrop { background: #000c; }
 .tech dt { color: var(--tan); }
 .tech dd { overflow-wrap: anywhere; }
 @media (max-width: 600px) { .tech div { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- Fleet race ---------- */
+
+.race { width: min(100vw - 32px, 1180px); margin-left: 50%; transform: translateX(-50%); font-size: 16px; line-height: 1.4; }
+.race:not(.ready) :is(.race-bar, .race-board, .race-clock, .race-key) { visibility: hidden; }
+.race.ready .race-wait { display: none; }
+.race-bar { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: end; padding: 12px 0; }
+.race-bar label { display: grid; gap: 4px; font-size: 14px; color: var(--dim); }
+.race-bar button { font: 600 15px var(--text); color: var(--ink); background: #22201d; border: 1px solid var(--edge); border-radius: 4px; min-height: 44px; padding: 8px 16px; cursor: pointer; }
+.race-bar button:hover { border-color: var(--red); }
+.race-bar [type="submit"], #race-play { background: var(--tan); border-color: var(--tan); color: var(--tan-ink); }
+#race-play { min-width: 124px; }
+.race-bar [type="range"] { flex: 1 1 200px; min-height: 44px; padding: 0; border: 0; background: none; accent-color: var(--tan); }
+.race-main { display: grid; gap: 0 12px; }
+.race-replay { padding-top: 10px; }
+.race-stage { position: relative; }
+.race-stage canvas { display: block; width: 100%; height: clamp(400px, 60vh, 620px); background: #1b3643; border-radius: 4px; }
+.race-stage p { position: absolute; margin: 0; }
+.race-clock { top: 10px; left: 10px; font: 600 22px/1 var(--display); font-variant-numeric: tabular-nums; background: #060607c7; padding: 9px 12px; border-radius: 3px; }
+.race-key { left: 10px; bottom: 10px; display: flex; gap: 8px; align-items: center; font-size: 13.5px; background: #060607c7; padding: 6px 10px; border-radius: 3px; }
+.race-key i { width: 84px; height: 10px; border-radius: 2px; border: 1px solid var(--edge); background: linear-gradient(90deg, rgb(46 84 98), rgb(27 54 67), rgb(9 22 30)); }
+.race-wait { inset: 0; display: grid; place-items: center; text-align: center; padding: 20px; }
+.prose .race-board { position: relative; list-style: none; padding: 0; margin: 0; height: 352px; overflow: hidden; }
+.race-board li { position: absolute; inset: 0 0 auto; margin: 0; height: 44px; transition: transform .35s; }
+.race-board button { width: 100%; height: 100%; display: grid; grid-template-columns: 20px 12px minmax(0, 1fr) auto 56px; gap: 9px; align-items: center; padding: 0 8px; border: 0; border-bottom: 1px solid #3a3733; background: var(--charcoal); color: var(--ink); font: 15px var(--text); text-align: left; cursor: pointer; font-variant-numeric: tabular-nums; }
+.race-board button:hover { color: var(--red); }
+.race-board button[aria-pressed="true"] { background: #33302b; }
+.race-board i, .boat-name i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; }
+.boat-name { white-space: nowrap; }
+.boat-name i { margin-right: 7px; }
+.race-board .rank { color: var(--tan); font-weight: 600; text-align: right; }
+.race-board b { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.race-board .doing, .race-board .pace { color: var(--dim); font-size: 14px; white-space: nowrap; }
+.race-board .pace { text-align: right; }
+.race-note { min-height: 1.5em; color: var(--tan); font-weight: 600; overflow-wrap: anywhere; }
+@media (min-width: 960px) { .race-main { grid-template-columns: minmax(0, 1fr) 356px; align-items: start; } .race-board { grid-area: 1 / 2; } .race-replay { grid-column: 1 / -1; } }
+@media (max-width: 620px) { .race-long { flex: 1 1 200px; } .race-bar select { width: 100%; } #race-play { min-width: 112px; } }
+@media (prefers-reduced-motion: reduce) { .race-board li { transition: none; } }
