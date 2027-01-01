@@ -1,0 +1,5 @@
+# The Moon's square in the Catalog's Planets section. Kept out of planets.yaml so it isn't counted as a planet.
+
+name: Moon
+type: Natural satellite
+when: Around first or last quarter, when long shadows bring out the craters

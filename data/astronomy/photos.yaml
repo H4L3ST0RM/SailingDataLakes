@@ -8,7 +8,8 @@
 # date     when it was taken
 # caption  one or two sentences
 # object   optional. M1 to M110 or a planet name. Fills that square in the Catalog, adds to the
-#          counts, and moves it to "Captured" on the Planets or Deep Sky page
+#          counts, and moves it to "Captured" on the Planets or Deep Sky page. Moon also works,
+#          but only fills its square
 # thumb    optional. Square picture for the Catalog; without it, one is cut from the middle
 # size     optional. Space in the Gallery: large, medium or small (small if left out)
 # details  optional. Any "label: value" pairs; setup.yaml adds the telescope, camera and so on

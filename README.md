@@ -67,7 +67,7 @@ hugo server -D
   title: Jupiter
   date: February 10, 2027
   caption: Best 900 of 3,000 frames.
-  object: Jupiter        # M1 to M110, or a planet; fills its Catalog square
+  object: Jupiter        # M1 to M110, a planet or Moon; fills its Catalog square
   details:               # optional
     Exposure: 3,000 x 10 ms, gain 200
 ```

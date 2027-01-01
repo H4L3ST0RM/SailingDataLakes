@@ -2,12 +2,15 @@
 {{- $planets := slice }}{{ $planetShots := slice }}{{ $messier := slice }}{{ $messierShots := slice -}}
 {{- $goals := dict "planets" (site.GetPage "/astronomy/planets").RelPermalink "deep" (site.GetPage "/astronomy/deep-sky").RelPermalink -}}
 
-{{- $order := slice "Mercury" "Venus" "Mars" "Jupiter" "Saturn" "Uranus" "Neptune" -}}
+{{- $order := slice "Mercury" "Venus" "Moon" "Mars" "Jupiter" "Saturn" "Uranus" "Neptune" -}}
+{{- $bodies := site.Data.astronomy.planets | append site.Data.astronomy.moon -}}
 {{- range $name := $order -}}
-  {{- with index (where site.Data.astronomy.planets "name" $name) 0 -}}
-    {{- $planets = $planets | append (dict "no" .name "name" "" "type" .type "find" (printf "%s planet %s" .name .type) "month" "" "framing" "") -}}
+  {{- with index (where $bodies "name" $name) 0 -}}
+    {{- $planet := ne .name "Moon" -}}
+    {{- $planets = $planets | append (dict "no" .name "name" "" "type" .type "find" (printf "%s %s%s" .name (cond $planet "planet " "") .type) "month" "" "framing" "") -}}
     {{- $facts := slice (dict "label" "Type" "value" .type) (dict "label" "Best time" "value" .when) -}}
-    {{- $shot := dict "title" .name "facts" $facts "link" (printf "%s#%s" $goals.planets .id) -}}
+    {{- $shot := dict "title" .name "facts" $facts -}}
+    {{- if $planet }}{{ $shot = merge $shot (dict "link" (printf "%s#%s" $goals.planets .id)) }}{{ end -}}
     {{- with partial "astronomy/photo-for.html" .name }}{{ $shot = merge (partial "astronomy/shot.html" .) $shot }}{{ end -}}
     {{- $planetShots = $planetShots | append $shot -}}
   {{- end -}}
