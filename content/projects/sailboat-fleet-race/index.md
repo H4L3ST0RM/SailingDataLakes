@@ -18,7 +18,7 @@ A while back I used [Q-learning to sail one boat to one waypoint](/projects/sail
 
 <!--more-->
 
-The race is being sailed in your browser as you watch, not played back from a recording. Press **New race** for a different one.
+The race is being sailed in your browser as you watch, not played back from a recording. Press **New race** for a different one. The code is [on GitHub](https://github.com/H4L3ST0RM/sailboat-fleet-race).
 
 {{< fleet-race >}}
 
@@ -100,6 +100,8 @@ You can check it yourself. Pick **Triangle** and **Heavy** above, and watch PPO.
 The simulator is written in Rust, which is what made it practical to train on tens of thousands of races on my own computer. For this page, the same code and the trained networks are compiled to WebAssembly. Your device sails the whole race in the first few seconds, while you're watching the start.
 
 Each race comes from a seed, so **Copy link** gives you a link to the exact race you're watching.
+
+The simulator, the training code, the notebooks, and the trained skippers are all in the [sailboat-fleet-race repo](https://github.com/H4L3ST0RM/sailboat-fleet-race).
 
 ## What I'd do next
 

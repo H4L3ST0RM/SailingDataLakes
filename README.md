@@ -79,7 +79,8 @@ at the top of the file list every option.
 ## The live sailboat race
 
 `content/projects/sailboat-fleet-race/` has no notebook. Its `fleet-race`
-shortcode runs `race.wasm`, which is compiled from the simulator's own project
+shortcode runs `race.wasm`, which is compiled from
+[sailboat-fleet-race](https://github.com/H4L3ST0RM/sailboat-fleet-race)
 (`tools/build_web.sh` there builds it and copies it here). After changing it or
 `assets/js/fleet-race/`, run:
 
