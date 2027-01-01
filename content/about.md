@@ -23,8 +23,8 @@ my own understanding of these algorithms, and it's grown into something I
 hope is useful to others working in the space too.
 
 Outside of work, I spend most of my time with my family. We're big
-on hobbies, such as sailing, kayaking, cooking, fishing, swimming,
-and shark tooth hunting! When I can, I'll try and include these activities
+on hobbies, such as sailing, cooking, hunting, astronomy, and
+astrophotography! When I can, I'll try and include these activities
 in my projects.
 
 If you spot an error or typo in a post, please email me so I can fix it.
