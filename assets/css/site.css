@@ -191,12 +191,14 @@ figcaption b { color: var(--ink); }
 .zoom:hover img { outline: 2px solid var(--red); }
 
 /* Planets and Deep Sky */
+.captured { padding-top: 0; }
 .goals { display: grid; gap: 48px; margin-top: 26px; }
 .goal .text { display: grid; gap: 8px; align-content: start; }
 .goal h3 { font: 600 22px/1.2 var(--display); }
 .goal .when { color: var(--red); font-weight: 600; }
 .goals .goal { display: grid; gap: 16px 32px; }
-.shots { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 560px)); align-items: start; }
+.shots { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; }
+.shots figure { flex: 1 1 280px; max-width: 640px; }
 .shots img { display: block; width: 100%; height: auto; border-radius: 3px; background: #000; }
 @media (min-width: 900px) { .goals .goal { grid-template-columns: 260px 1fr; } }
 .todo { display: grid; gap: 0 40px; margin-top: 22px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }

@@ -7,7 +7,7 @@
 {{- end }}
 <header class="band"><h1>{{ .Title }}</h1><p class="lead">{{ .Params.intro }}</p>{{ with .Params.note }}<p class="lead">{{ . }}</p>{{ end }}</header>
 {{- with $done }}
-<section class="band">
+<section class="band captured">
   <h2>Captured</h2>
   <div class="goals">
     {{- range . }}
