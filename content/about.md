@@ -18,9 +18,8 @@ This site is where I nerd out on machine learning and applied math for fun
 — concept, math, and implementation, worked through from scratch — along
 with side projects (often ML applied to something totally unrelated to my
 day job, like sailing or baseball) and the occasional opinion on AI, ML,
-and fraud prevention. I started it as an accountability tool for deepening
-my own understanding of these algorithms, and it's grown into something I
-hope is useful to others working in the space too.
+and fraud prevention. I hope it's useful to others working in the space
+too.
 
 Outside of work, I spend most of my time with my family. We're big
 on hobbies, such as sailing, cooking, hunting, astronomy, and
