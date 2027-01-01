@@ -33,6 +33,9 @@ data/astronomy/          My photos, the 110 Messier objects, and the target list
 assets/astronomy/photos/ Every picture on the Astronomy pages
 assets/css/site.css      The whole site's stylesheet
 assets/js/astronomy.js   Photo window and Catalog filters
+assets/js/fleet-race/    The live sailboat race: race.mjs (the race), main.js (the page)
+assets/fleet-race/       race.wasm, the simulator and its trained networks, compiled
+tests/                   Tests for the sailboat race
 layouts/       The site's own templates, used in place of the theme's (theme is
                never edited directly — see below)
 themes/hugo-coder/   Vendored theme, git submodule
@@ -72,6 +75,17 @@ hugo server -D
 The Gallery, the Catalog and the "captured" counts all update from that entry,
 and the target moves to "Captured" on the Planets or Deep Sky page. The comments
 at the top of the file list every option.
+
+## The live sailboat race
+
+`content/projects/sailboat-fleet-race/` has no notebook. Its `fleet-race`
+shortcode runs `race.wasm`, which is compiled from the simulator's own project
+(`tools/build_web.sh` there builds it and copies it here). After changing it or
+`assets/js/fleet-race/`, run:
+
+```bash
+node --test tests/fleet-race.test.mjs
+```
 
 ## Notes for contributors (i.e. future me)
 
