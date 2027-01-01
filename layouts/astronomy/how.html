@@ -1,0 +1,5 @@
+{{ define "title" }}{{ .Title }} · Astronomy · {{ site.Title }}{{ end }}
+{{ define "content" }}
+<header class="band"><h1>{{ .Title }}</h1><p class="lead">{{ .Params.intro }}</p></header>
+{{ .Content }}
+{{ end }}

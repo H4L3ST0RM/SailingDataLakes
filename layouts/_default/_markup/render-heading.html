@@ -1,0 +1,4 @@
+{{- /* Notebook pages repeat their title as a top-level heading. The page already shows it, so skip that one. */ -}}
+{{- if not (and (eq .Level 1) (eq (.PlainText | htmlUnescape) .Page.Title)) -}}
+<h{{ .Level }} id="{{ .Anchor | safeURL }}">{{ .Text | safeHTML }}<a class="hash" href="#{{ .Anchor | safeURL }}" aria-label="Link to this heading">#</a></h{{ .Level }}>
+{{- end -}}

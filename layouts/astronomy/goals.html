@@ -1,0 +1,40 @@
+{{ define "title" }}{{ .Title }} · Astronomy · {{ site.Title }}{{ end }}
+{{ define "content" }}
+{{- $done := slice }}{{ $todo := slice }}
+{{- range index site.Data.astronomy .Params.cards }}
+  {{- $mine := partial "astronomy/photo-for.html" (.object | default .name) }}
+  {{- if $mine }}{{ $done = $done | append (dict "card" . "mine" $mine) }}{{ else }}{{ $todo = $todo | append . }}{{ end }}
+{{- end }}
+<header class="band"><h1>{{ .Title }}</h1><p class="lead">{{ .Params.intro }}</p>{{ with .Params.note }}<p class="lead">{{ . }}</p>{{ end }}</header>
+{{- with $done }}
+<section class="band">
+  <h2>Captured</h2>
+  <div class="goals">
+    {{- range . }}
+    {{- $img := partial "astronomy/image.html" .mine.image }}
+    <article class="goal" id="{{ .card.id }}">
+      {{ template "goal-text" .card }}
+      <div class="shots">
+        <figure><img src="{{ $img.RelPermalink }}" alt="{{ .mine.title }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy"><figcaption>{{ .mine.date }}. {{ .mine.caption }}</figcaption></figure>
+        {{- range .card.extra }}
+        {{- $img := partial "astronomy/image.html" .image }}
+        <figure><img src="{{ $img.RelPermalink }}" alt="{{ .alt }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy"><figcaption>{{ .caption }}</figcaption></figure>
+        {{- end }}
+      </div>
+    </article>
+    {{- end }}
+  </div>
+</section>
+{{- end }}
+{{- with $todo }}
+<section class="band soft">
+  <h2>Still to shoot</h2>
+  <div class="todo">
+    {{- range . }}
+    <article class="goal" id="{{ .id }}">{{ template "goal-text" . }}</article>
+    {{- end }}
+  </div>
+</section>
+{{- end }}
+{{ end }}
+{{ define "goal-text" }}<div class="text"><h3>{{ .name }}</h3><p class="when">{{ .when }}</p>{{ range .notes }}<p>{{ . }}</p>{{ end }}</div>{{ end }}

@@ -1,0 +1,57 @@
+{{ define "content" }}
+<section class="band">
+  <div class="intro">
+    <div class="words">
+      <h1>{{ site.Params.author }}</h1>
+      <p class="tag">{{ delimit site.Params.info ", " }}</p>
+      {{ .Content }}
+      <ul class="links">
+        <li><a href="{{ "about/" | relURL }}">More about me</a></li>
+        {{- range where (sort site.Params.social "weight") "name" "ne" "RSS" }}
+        <li><a href="{{ .url }}">{{ .name }}</a></li>
+        {{- end }}
+      </ul>
+    </div>
+    {{- with resources.Get "images/john-ballpark.jpg" }}
+    <img src="{{ .RelPermalink }}" alt="John in an Astros cap and Space City jersey at the ballpark" width="{{ .Width }}" height="{{ .Height }}">
+    {{- end }}
+  </div>
+</section>
+
+{{- with site.GetPage "/posts" }}
+<section class="band soft">
+  <h2>{{ .Title }}</h2>
+  {{ partial "entries.html" (dict "pages" (first 4 .RegularPages.ByDate.Reverse) "heading" "h3") }}
+  <a class="more" href="{{ .RelPermalink }}">All {{ len .RegularPages }} posts</a>
+</section>
+{{- end }}
+
+{{- with site.GetPage "/astronomy" }}
+{{- $photo := partial "astronomy/image.html" .Params.hero }}
+<section class="band">
+  <div class="split">
+    <a href="{{ .RelPermalink }}"><img src="{{ ($photo.Resize "1100x q85").RelPermalink }}" alt="{{ .Params.heroAlt }}" width="1100" height="{{ div (mul 1100 $photo.Height) $photo.Width }}" loading="lazy"></a>
+    <div>
+      <h2>{{ .Title }}</h2>
+      <p class="lead">{{ .Description }}</p>
+      {{ partial "astronomy/tally.html" . }}
+      <a class="more" href="{{ .RelPermalink }}">See the photos and the plan</a>
+    </div>
+  </div>
+</section>
+{{- end }}
+
+{{- with site.GetPage "/projects" }}
+<section class="band tan">
+  <h2>{{ .Title }}</h2>
+  <div class="three">
+    {{- range first 3 .RegularPages.ByDate.Reverse }}
+    <div><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Description }}</p></div>
+    {{- end }}
+  </div>
+  {{- if gt (len .RegularPages) 3 }}
+  <a class="more" href="{{ .RelPermalink }}">All {{ len .RegularPages }} projects</a>
+  {{- end }}
+</section>
+{{- end }}
+{{ end }}

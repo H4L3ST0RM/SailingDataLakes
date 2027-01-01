@@ -1,0 +1,27 @@
+{{- /* Returns the Catalog's two lists: what each square shows, and what its window shows. */ -}}
+{{- $planets := slice }}{{ $planetShots := slice }}{{ $messier := slice }}{{ $messierShots := slice -}}
+{{- $goals := dict "planets" (site.GetPage "/astronomy/planets").RelPermalink "deep" (site.GetPage "/astronomy/deep-sky").RelPermalink -}}
+
+{{- $order := slice "Mercury" "Venus" "Mars" "Jupiter" "Saturn" "Uranus" "Neptune" -}}
+{{- range $name := $order -}}
+  {{- with index (where site.Data.astronomy.planets "name" $name) 0 -}}
+    {{- $planets = $planets | append (dict "no" .name "name" "" "type" .type "find" (printf "%s planet %s" .name .type) "month" "" "framing" "") -}}
+    {{- $facts := slice (dict "label" "Type" "value" .type) (dict "label" "Best time" "value" .when) -}}
+    {{- $shot := dict "title" .name "facts" $facts "link" (printf "%s#%s" $goals.planets .id) -}}
+    {{- with partial "astronomy/photo-for.html" .name }}{{ $shot = merge (partial "astronomy/shot.html" .) $shot }}{{ end -}}
+    {{- $planetShots = $planetShots | append $shot -}}
+  {{- end -}}
+{{- end -}}
+
+{{- range site.Data.astronomy.messier -}}
+  {{- $messier = $messier | append (dict "no" .id "name" .name "type" .type "find" (printf "%s %s %s %s" .id .name .type .constellation) "month" .month "framing" (index (findRE `^\w+` .framing) 0)) -}}
+  {{- $facts := slice (dict "label" "Best month" "value" .month) (dict "label" "Highest point" "value" (printf "%v°" .highest)) (dict "label" "In my frame" "value" .framing) -}}
+  {{- $photo := partial "astronomy/photo-for.html" .id -}}
+  {{- if not $photo }}{{ $facts = slice (dict "label" "Type" "value" .type) (dict "label" "Constellation" "value" .constellation) (dict "label" "Size" "value" (printf "%s′" .size)) | append $facts }}{{ end -}}
+  {{- $title := .id }}{{ with .name }}{{ $title = printf "%s, %s" $title . }}{{ end -}}
+  {{- $shot := dict "title" $title "facts" $facts -}}
+  {{- with .card }}{{ $shot = merge $shot (dict "link" (printf "%s#%s" $goals.deep .)) }}{{ end -}}
+  {{- with $photo }}{{ $shot = merge (partial "astronomy/shot.html" .) $shot }}{{ end -}}
+  {{- $messierShots = $messierShots | append $shot -}}
+{{- end -}}
+{{- return (dict "planets" $planets "messier" $messier "shots" (dict "planets" $planetShots "messier" $messierShots)) -}}

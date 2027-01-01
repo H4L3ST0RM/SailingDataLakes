@@ -1,0 +1,9 @@
+<footer class="foot">
+  <span>© {{ with site.Params.since }}{{ . }}–{{ end }}{{ now.Year }} {{ site.Params.author }}. Built with <a href="https://gohugo.io/">Hugo</a>.</span>
+  <ul>
+    <li><a href="{{ "about/" | relURL }}">About</a></li>
+    {{- range sort site.Params.social "weight" }}
+    <li><a href="{{ .url }}"{{ with .rel }} rel="{{ . }}"{{ end }}>{{ .name }}</a></li>
+    {{- end }}
+  </ul>
+</footer>

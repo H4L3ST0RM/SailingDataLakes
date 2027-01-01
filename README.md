@@ -24,12 +24,17 @@ generated page so the code is fully reproducible.
 content/
   posts/       ML/math walkthrough posts, one directory per post
   projects/    Side projects, one directory per project
+  astronomy/   Overview plus five pages: Catalog, Planets, Deep Sky, Gallery, How
+  _index.md    Homepage introduction
   about.md
   resume.md
 static/        Static assets (images, robots.txt)
-assets/scss/   Site-specific style overrides
-layouts/       Site-specific layout/partial overrides (theme is never
-               edited directly — see below)
+data/astronomy/          My photos, the 110 Messier objects, and the target lists
+assets/astronomy/photos/ Every picture on the Astronomy pages
+assets/css/site.css      The whole site's stylesheet
+assets/js/astronomy.js   Photo window and Catalog filters
+layouts/       The site's own templates, used in place of the theme's (theme is
+               never edited directly — see below)
 themes/hugo-coder/   Vendored theme, git submodule
 ```
 
@@ -49,11 +54,31 @@ hugo server -D
 
 `-D` includes draft content. The site is served at `http://localhost:1313`.
 
+## Adding an astronomy photo
+
+1. Put the picture in `assets/astronomy/photos/`.
+2. Add an entry at the top of `data/astronomy/photos.yaml`:
+
+```yaml
+- image: jupiter.jpg
+  title: Jupiter
+  date: February 10, 2027
+  caption: Best 900 of 3,000 frames.
+  object: Jupiter        # M1 to M110, or a planet; fills its Catalog square
+  details:               # optional
+    Exposure: 3,000 x 10 ms, gain 200
+```
+
+The Gallery, the Catalog and the "captured" counts all update from that entry,
+and the target moves to "Captured" on the Planets or Deep Sky page. The comments
+at the top of the file list every option.
+
 ## Notes for contributors (i.e. future me)
 
 - The `hugo-coder` theme is a **git submodule** — never edit files under
-  `themes/hugo-coder/` directly, those changes won't be tracked. Site
-  styling goes in `assets/scss/custom.scss`; layout overrides go in this
-  repo's own `layouts/` (Hugo prefers the project's layouts over the
-  theme's for any matching path).
+  `themes/hugo-coder/` directly, those changes won't be tracked. The site's look
+  comes from `assets/css/site.css` and the templates in `layouts/`; the theme now
+  only supplies a few small pieces, such as the analytics tag.
+- Avoid short class names like `line`, `k` or `s` in the stylesheet: Hugo's code
+  highlighter uses them too.
 - Merging to `main` **is** the deploy — there's no separate release step.

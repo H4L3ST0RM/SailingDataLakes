@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Lang }}"{{ if eq .Section "astronomy" }} class="has-tabs"{{ end }}>
+<head>
+  <title>{{ block "title" . }}{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}{{ end }}</title>
+  {{ partial "head.html" . }}
+</head>
+<body class="{{ block "bodyclass" . }}{{ end }}">
+  <a class="skip" href="#main">Skip to content</a>
+  {{ partial "header.html" . }}
+  <main id="main">
+    {{- block "content" . }}{{ end -}}
+  </main>
+  {{ partial "footer.html" . }}
+  {{- block "scripts" . }}{{ end }}
+  {{- if and site.Params.goatCounter site.Params.goatCounter.code hugo.IsProduction }}
+  {{ partial "analytics/goatcounter" . }}
+  {{- end }}
+</body>
+</html>

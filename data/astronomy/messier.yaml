@@ -1,0 +1,112 @@
+# The 110 Messier objects. size is in arcminutes; highest is degrees above my horizon;
+# framing is for the 42.6 x 24.0 arcminute camera frame. card links to an entry in deep_sky.yaml.
+- {"id": "M1", "name": "Crab Nebula", "type": "Supernova remnant", "constellation": "Taurus", "size": "8", "month": "January", "highest": 82, "framing": "Fits, small", "card": "m1"}
+- {"id": "M2", "name": "", "type": "Globular cluster", "constellation": "Aquarius", "size": "8.4", "month": "September", "highest": 59, "framing": "Fits, small"}
+- {"id": "M3", "name": "", "type": "Globular cluster", "constellation": "Canes Venatici", "size": "16", "month": "June", "highest": 89, "framing": "Fits well"}
+- {"id": "M4", "name": "", "type": "Globular cluster", "constellation": "Scorpius", "size": "28", "month": "July", "highest": 34, "framing": "Mosaic, about 2 frames"}
+- {"id": "M5", "name": "", "type": "Globular cluster", "constellation": "Serpens", "size": "15", "month": "June", "highest": 62, "framing": "Fits well"}
+- {"id": "M6", "name": "Butterfly Cluster", "type": "Open cluster", "constellation": "Scorpius", "size": "16", "month": "August", "highest": 28, "framing": "Fits well"}
+- {"id": "M7", "name": "Ptolemy's Cluster", "type": "Open cluster", "constellation": "Scorpius", "size": "22", "month": "August", "highest": 25, "framing": "Fits well"}
+- {"id": "M8", "name": "Lagoon Nebula", "type": "Nebula", "constellation": "Sagittarius", "size": "45", "month": "August", "highest": 36, "framing": "Mosaic, about 4 frames", "card": "m8"}
+- {"id": "M9", "name": "", "type": "Globular cluster", "constellation": "Ophiuchus", "size": "6.9", "month": "July", "highest": 42, "framing": "Fits, small"}
+- {"id": "M10", "name": "", "type": "Globular cluster", "constellation": "Ophiuchus", "size": "9.3", "month": "July", "highest": 56, "framing": "Fits well"}
+- {"id": "M11", "name": "Wild Duck Cluster", "type": "Open cluster", "constellation": "Scutum", "size": "9", "month": "August", "highest": 54, "framing": "Fits well", "card": "m11"}
+- {"id": "M12", "name": "", "type": "Globular cluster", "constellation": "Ophiuchus", "size": "11", "month": "July", "highest": 58, "framing": "Fits well"}
+- {"id": "M13", "name": "Hercules Cluster", "type": "Globular cluster", "constellation": "Hercules", "size": "16", "month": "July", "highest": 83, "framing": "Fits well", "card": "m13"}
+- {"id": "M14", "name": "", "type": "Globular cluster", "constellation": "Ophiuchus", "size": "9.9", "month": "August", "highest": 57, "framing": "Fits well"}
+- {"id": "M15", "name": "", "type": "Globular cluster", "constellation": "Pegasus", "size": "11", "month": "September", "highest": 72, "framing": "Fits well"}
+- {"id": "M16", "name": "Eagle Nebula", "type": "Nebula", "constellation": "Serpens", "size": "35", "month": "August", "highest": 46, "framing": "Mosaic, about 2 frames", "card": "m16"}
+- {"id": "M17", "name": "Omega (Swan) Nebula", "type": "Nebula", "constellation": "Sagittarius", "size": "13", "month": "August", "highest": 44, "framing": "Fits well", "card": "m17"}
+- {"id": "M18", "name": "", "type": "Open cluster", "constellation": "Sagittarius", "size": "6", "month": "August", "highest": 43, "framing": "Fits, small"}
+- {"id": "M19", "name": "", "type": "Globular cluster", "constellation": "Ophiuchus", "size": "7.5", "month": "July", "highest": 34, "framing": "Fits, small"}
+- {"id": "M20", "name": "Trifid Nebula", "type": "Nebula", "constellation": "Sagittarius", "size": "28", "month": "August", "highest": 37, "framing": "Mosaic, about 2 frames", "card": "m20"}
+- {"id": "M21", "name": "", "type": "Open cluster", "constellation": "Sagittarius", "size": "6", "month": "August", "highest": 38, "framing": "Fits, small"}
+- {"id": "M22", "name": "", "type": "Globular cluster", "constellation": "Sagittarius", "size": "13", "month": "August", "highest": 36, "framing": "Fits well"}
+- {"id": "M23", "name": "", "type": "Open cluster", "constellation": "Sagittarius", "size": "17", "month": "August", "highest": 41, "framing": "Fits well"}
+- {"id": "M24", "name": "Sagittarius Star Cloud", "type": "Star cloud", "constellation": "Sagittarius", "size": "120", "month": "August", "highest": 42, "framing": "Mosaic, about 12 frames"}
+- {"id": "M25", "name": "", "type": "Open cluster", "constellation": "Sagittarius", "size": "14", "month": "August", "highest": 41, "framing": "Fits well"}
+- {"id": "M26", "name": "", "type": "Open cluster", "constellation": "Scutum", "size": "6", "month": "August", "highest": 51, "framing": "Fits, small"}
+- {"id": "M27", "name": "Dumbbell Nebula", "type": "Planetary nebula", "constellation": "Vulpecula", "size": "6.7", "month": "September", "highest": 83, "framing": "Fits, small", "card": "m27"}
+- {"id": "M28", "name": "", "type": "Globular cluster", "constellation": "Sagittarius", "size": "5.1", "month": "August", "highest": 35, "framing": "Fits, small"}
+- {"id": "M29", "name": "", "type": "Open cluster", "constellation": "Cygnus", "size": "3.6", "month": "September", "highest": 81, "framing": "Fits, small"}
+- {"id": "M30", "name": "", "type": "Globular cluster", "constellation": "Capricornus", "size": "9", "month": "October", "highest": 37, "framing": "Fits well"}
+- {"id": "M31", "name": "Andromeda Galaxy", "type": "Galaxy", "constellation": "Andromeda", "size": "178", "month": "November", "highest": 79, "framing": "Mosaic, about 20 frames", "card": "m31"}
+- {"id": "M32", "name": "", "type": "Galaxy", "constellation": "Andromeda", "size": "7.7", "month": "November", "highest": 79, "framing": "Fits, small"}
+- {"id": "M33", "name": "Triangulum Galaxy", "type": "Galaxy", "constellation": "Triangulum", "size": "62", "month": "November", "highest": 89, "framing": "Mosaic, about 4 frames", "card": "m33"}
+- {"id": "M34", "name": "", "type": "Open cluster", "constellation": "Perseus", "size": "22", "month": "December", "highest": 77, "framing": "Fits well"}
+- {"id": "M35", "name": "", "type": "Open cluster", "constellation": "Gemini", "size": "24", "month": "February", "highest": 85, "framing": "Mosaic, about 2 frames"}
+- {"id": "M36", "name": "", "type": "Open cluster", "constellation": "Auriga", "size": "7.2", "month": "January", "highest": 86, "framing": "Fits, small"}
+- {"id": "M37", "name": "", "type": "Open cluster", "constellation": "Auriga", "size": "11", "month": "February", "highest": 87, "framing": "Fits well"}
+- {"id": "M38", "name": "", "type": "Open cluster", "constellation": "Auriga", "size": "9.6", "month": "January", "highest": 84, "framing": "Fits well"}
+- {"id": "M39", "name": "", "type": "Open cluster", "constellation": "Cygnus", "size": "20", "month": "September", "highest": 71, "framing": "Fits well"}
+- {"id": "M40", "name": "Winnecke 4 (double star)", "type": "Star group", "constellation": "Ursa Major", "size": "1", "month": "May", "highest": 62, "framing": "Tiny: add the Barlow"}
+- {"id": "M41", "name": "", "type": "Open cluster", "constellation": "Canis Major", "size": "12", "month": "February", "highest": 39, "framing": "Fits well"}
+- {"id": "M42", "name": "Orion Nebula", "type": "Nebula", "constellation": "Orion", "size": "90", "month": "January", "highest": 55, "framing": "Mosaic, about 9 frames", "card": "m42"}
+- {"id": "M43", "name": "De Mairan's Nebula", "type": "Nebula", "constellation": "Orion", "size": "20", "month": "January", "highest": 55, "framing": "Fits well", "card": "m43"}
+- {"id": "M44", "name": "Beehive Cluster", "type": "Open cluster", "constellation": "Cancer", "size": "109", "month": "March", "highest": 80, "framing": "Mosaic, about 18 frames"}
+- {"id": "M45", "name": "Pleiades", "type": "Open cluster", "constellation": "Taurus", "size": "150", "month": "January", "highest": 84, "framing": "Mosaic, about 32 frames", "card": "m45"}
+- {"id": "M46", "name": "", "type": "Open cluster", "constellation": "Puppis", "size": "21", "month": "March", "highest": 45, "framing": "Fits well"}
+- {"id": "M47", "name": "", "type": "Open cluster", "constellation": "Puppis", "size": "20", "month": "March", "highest": 46, "framing": "Fits well"}
+- {"id": "M48", "name": "", "type": "Open cluster", "constellation": "Hydra", "size": "28", "month": "March", "highest": 54, "framing": "Mosaic, about 2 frames"}
+- {"id": "M49", "name": "", "type": "Galaxy", "constellation": "Virgo", "size": "10", "month": "May", "highest": 68, "framing": "Fits well"}
+- {"id": "M50", "name": "", "type": "Open cluster", "constellation": "Monoceros", "size": "14", "month": "February", "highest": 52, "framing": "Fits well"}
+- {"id": "M51", "name": "Whirlpool Galaxy", "type": "Galaxy", "constellation": "Canes Venatici", "size": "14", "month": "May", "highest": 73, "framing": "Fits well", "card": "m51"}
+- {"id": "M52", "name": "", "type": "Open cluster", "constellation": "Cassiopeia", "size": "9.9", "month": "October", "highest": 58, "framing": "Fits well"}
+- {"id": "M53", "name": "", "type": "Globular cluster", "constellation": "Coma Berenices", "size": "9", "month": "May", "highest": 78, "framing": "Fits well"}
+- {"id": "M54", "name": "", "type": "Globular cluster", "constellation": "Sagittarius", "size": "5.1", "month": "August", "highest": 30, "framing": "Fits, small"}
+- {"id": "M55", "name": "", "type": "Globular cluster", "constellation": "Sagittarius", "size": "12", "month": "September", "highest": 29, "framing": "Fits well"}
+- {"id": "M56", "name": "", "type": "Globular cluster", "constellation": "Lyra", "size": "5.8", "month": "August", "highest": 90, "framing": "Fits, small"}
+- {"id": "M57", "name": "Ring Nebula", "type": "Planetary nebula", "constellation": "Lyra", "size": "1.3", "month": "August", "highest": 87, "framing": "Tiny: add the Barlow", "card": "m57"}
+- {"id": "M58", "name": "", "type": "Galaxy", "constellation": "Virgo", "size": "5", "month": "May", "highest": 72, "framing": "Fits, small"}
+- {"id": "M59", "name": "", "type": "Galaxy", "constellation": "Virgo", "size": "4.5", "month": "May", "highest": 72, "framing": "Fits, small"}
+- {"id": "M60", "name": "", "type": "Galaxy", "constellation": "Virgo", "size": "6.8", "month": "May", "highest": 72, "framing": "Fits, small"}
+- {"id": "M61", "name": "", "type": "Galaxy", "constellation": "Virgo", "size": "6.9", "month": "May", "highest": 65, "framing": "Fits, small"}
+- {"id": "M62", "name": "", "type": "Globular cluster", "constellation": "Ophiuchus", "size": "7.8", "month": "July", "highest": 30, "framing": "Fits, small"}
+- {"id": "M63", "name": "Sunflower Galaxy", "type": "Galaxy", "constellation": "Canes Venatici", "size": "12", "month": "May", "highest": 78, "framing": "Fits well"}
+- {"id": "M64", "name": "Black Eye Galaxy", "type": "Galaxy", "constellation": "Coma Berenices", "size": "11", "month": "May", "highest": 82, "framing": "Fits well"}
+- {"id": "M65", "name": "", "type": "Galaxy", "constellation": "Leo", "size": "7.6", "month": "April", "highest": 73, "framing": "Fits, small"}
+- {"id": "M66", "name": "", "type": "Galaxy", "constellation": "Leo", "size": "10", "month": "April", "highest": 73, "framing": "Fits well"}
+- {"id": "M67", "name": "", "type": "Open cluster", "constellation": "Cancer", "size": "33", "month": "March", "highest": 72, "framing": "Mosaic, about 2 frames"}
+- {"id": "M68", "name": "", "type": "Globular cluster", "constellation": "Hydra", "size": "6.6", "month": "May", "highest": 33, "framing": "Fits, small"}
+- {"id": "M69", "name": "", "type": "Globular cluster", "constellation": "Sagittarius", "size": "5.7", "month": "August", "highest": 28, "framing": "Fits, small"}
+- {"id": "M70", "name": "", "type": "Globular cluster", "constellation": "Sagittarius", "size": "6.6", "month": "August", "highest": 28, "framing": "Fits, small"}
+- {"id": "M71", "name": "", "type": "Globular cluster", "constellation": "Sagitta", "size": "6.9", "month": "September", "highest": 79, "framing": "Fits, small"}
+- {"id": "M72", "name": "", "type": "Globular cluster", "constellation": "Aquarius", "size": "4.5", "month": "September", "highest": 48, "framing": "Fits, small"}
+- {"id": "M73", "name": "Four-star group", "type": "Star group", "constellation": "Aquarius", "size": "3", "month": "September", "highest": 48, "framing": "Fits, small"}
+- {"id": "M74", "name": "", "type": "Galaxy", "constellation": "Pisces", "size": "9.9", "month": "December", "highest": 76, "framing": "Fits well"}
+- {"id": "M75", "name": "", "type": "Globular cluster", "constellation": "Sagittarius", "size": "3.6", "month": "September", "highest": 38, "framing": "Fits, small"}
+- {"id": "M76", "name": "Little Dumbbell", "type": "Planetary nebula", "constellation": "Perseus", "size": "1.1", "month": "December", "highest": 68, "framing": "Tiny: add the Barlow"}
+- {"id": "M77", "name": "", "type": "Galaxy", "constellation": "Cetus", "size": "6.1", "month": "December", "highest": 60, "framing": "Fits, small"}
+- {"id": "M78", "name": "", "type": "Nebula", "constellation": "Orion", "size": "4.5", "month": "February", "highest": 60, "framing": "Fits, small"}
+- {"id": "M79", "name": "", "type": "Globular cluster", "constellation": "Lepus", "size": "7.2", "month": "January", "highest": 36, "framing": "Fits, small"}
+- {"id": "M80", "name": "", "type": "Globular cluster", "constellation": "Scorpius", "size": "5.7", "month": "July", "highest": 37, "framing": "Fits, small"}
+- {"id": "M81", "name": "Bode's Galaxy", "type": "Galaxy", "constellation": "Ursa Major", "size": "22", "month": "April", "highest": 51, "framing": "Fits well", "card": "m81"}
+- {"id": "M82", "name": "Cigar Galaxy", "type": "Galaxy", "constellation": "Ursa Major", "size": "11", "month": "April", "highest": 50, "framing": "Fits well", "card": "m81"}
+- {"id": "M83", "name": "Southern Pinwheel", "type": "Galaxy", "constellation": "Hydra", "size": "14", "month": "June", "highest": 30, "framing": "Fits well"}
+- {"id": "M84", "name": "", "type": "Galaxy", "constellation": "Virgo", "size": "7.4", "month": "May", "highest": 73, "framing": "Fits, small"}
+- {"id": "M85", "name": "", "type": "Galaxy", "constellation": "Coma Berenices", "size": "7", "month": "May", "highest": 78, "framing": "Fits, small"}
+- {"id": "M86", "name": "", "type": "Galaxy", "constellation": "Virgo", "size": "12", "month": "May", "highest": 73, "framing": "Fits well"}
+- {"id": "M87", "name": "Virgo A", "type": "Galaxy", "constellation": "Virgo", "size": "7.1", "month": "May", "highest": 73, "framing": "Fits, small"}
+- {"id": "M88", "name": "", "type": "Galaxy", "constellation": "Coma Berenices", "size": "8.7", "month": "May", "highest": 75, "framing": "Fits, small"}
+- {"id": "M89", "name": "", "type": "Galaxy", "constellation": "Virgo", "size": "8.1", "month": "May", "highest": 73, "framing": "Fits, small"}
+- {"id": "M90", "name": "", "type": "Galaxy", "constellation": "Virgo", "size": "9.1", "month": "May", "highest": 73, "framing": "Fits well"}
+- {"id": "M91", "name": "", "type": "Galaxy", "constellation": "Coma Berenices", "size": "5.5", "month": "May", "highest": 75, "framing": "Fits, small"}
+- {"id": "M92", "name": "", "type": "Globular cluster", "constellation": "Hercules", "size": "14", "month": "July", "highest": 77, "framing": "Fits well"}
+- {"id": "M93", "name": "", "type": "Open cluster", "constellation": "Puppis", "size": "15", "month": "March", "highest": 36, "framing": "Fits well"}
+- {"id": "M94", "name": "", "type": "Galaxy", "constellation": "Canes Venatici", "size": "7.7", "month": "May", "highest": 79, "framing": "Fits, small"}
+- {"id": "M95", "name": "", "type": "Galaxy", "constellation": "Leo", "size": "7.2", "month": "April", "highest": 72, "framing": "Fits, small"}
+- {"id": "M96", "name": "", "type": "Galaxy", "constellation": "Leo", "size": "8.3", "month": "April", "highest": 72, "framing": "Fits, small"}
+- {"id": "M97", "name": "Owl Nebula", "type": "Planetary nebula", "constellation": "Ursa Major", "size": "3.6", "month": "April", "highest": 65, "framing": "Fits, small"}
+- {"id": "M98", "name": "", "type": "Galaxy", "constellation": "Coma Berenices", "size": "11", "month": "May", "highest": 75, "framing": "Fits well"}
+- {"id": "M99", "name": "", "type": "Galaxy", "constellation": "Coma Berenices", "size": "5", "month": "May", "highest": 75, "framing": "Fits, small"}
+- {"id": "M100", "name": "", "type": "Galaxy", "constellation": "Coma Berenices", "size": "6.1", "month": "May", "highest": 76, "framing": "Fits, small"}
+- {"id": "M101", "name": "Pinwheel Galaxy", "type": "Galaxy", "constellation": "Ursa Major", "size": "24", "month": "June", "highest": 65, "framing": "Fits well", "card": "m101"}
+- {"id": "M102", "name": "Spindle Galaxy (NGC 5866)", "type": "Galaxy", "constellation": "Draco", "size": "6.5", "month": "June", "highest": 64, "framing": "Fits, small"}
+- {"id": "M103", "name": "", "type": "Open cluster", "constellation": "Cassiopeia", "size": "4.5", "month": "November", "highest": 59, "framing": "Fits, small"}
+- {"id": "M104", "name": "Sombrero Galaxy", "type": "Galaxy", "constellation": "Virgo", "size": "8.4", "month": "May", "highest": 49, "framing": "Fits, small", "card": "m104"}
+- {"id": "M105", "name": "", "type": "Galaxy", "constellation": "Leo", "size": "4.9", "month": "April", "highest": 73, "framing": "Fits, small"}
+- {"id": "M106", "name": "", "type": "Galaxy", "constellation": "Canes Venatici", "size": "17", "month": "May", "highest": 72, "framing": "Fits well"}
+- {"id": "M107", "name": "", "type": "Globular cluster", "constellation": "Ophiuchus", "size": "7.8", "month": "July", "highest": 47, "framing": "Fits, small"}
+- {"id": "M108", "name": "", "type": "Galaxy", "constellation": "Ursa Major", "size": "4", "month": "April", "highest": 64, "framing": "Fits, small"}
+- {"id": "M109", "name": "", "type": "Galaxy", "constellation": "Ursa Major", "size": "8.1", "month": "May", "highest": 66, "framing": "Fits, small"}
+- {"id": "M110", "name": "", "type": "Galaxy", "constellation": "Andromeda", "size": "16", "month": "November", "highest": 78, "framing": "Fits well"}

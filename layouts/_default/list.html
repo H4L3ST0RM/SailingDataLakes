@@ -1,0 +1,9 @@
+{{ define "title" }}{{ if eq .Kind "term" }}{{ .Data.Singular | title }}: {{ end }}{{ .Title }} · {{ site.Title }}{{ end }}
+{{ define "bodyclass" }}reading{{ end }}
+{{ define "content" }}
+<section class="band">
+  <h1>{{ .Title }}</h1>
+  {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+  {{ partial "entries.html" (dict "pages" .Pages) }}
+</section>
+{{ end }}

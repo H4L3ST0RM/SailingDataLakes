@@ -1,0 +1,18 @@
+{{ define "content" }}
+<section class="band">
+  <div class="hero">
+    <div>
+      <h1>{{ .Params.heading }}</h1>
+      <p>{{ .Params.intro }}</p>
+      {{ partial "astronomy/tally.html" . }}
+    </div>
+    {{- $img := partial "astronomy/image.html" .Params.hero }}
+    <a class="zoom" href="{{ $img.RelPermalink }}" data-list="hero" data-at="0"><img src="{{ $img.RelPermalink }}" alt="{{ .Params.heroAlt }}" width="{{ $img.Width }}" height="{{ $img.Height }}"></a>
+  </div>
+</section>
+{{ .Content }}
+{{ end }}
+{{ define "scripts" }}
+{{- $photo := index (where site.Data.astronomy.photos "image" .Params.hero) 0 }}
+{{- partial "astronomy/window.html" (dict "hero" (slice (partial "astronomy/shot.html" $photo))) }}
+{{ end }}

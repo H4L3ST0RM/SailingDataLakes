@@ -1,0 +1,20 @@
+{{ define "title" }}{{ .Title }} · Astronomy · {{ site.Title }}{{ end }}
+{{ define "bodyclass" }}reading{{ end }}
+{{ define "content" }}
+{{- $n := partialCached "astronomy/counts.html" . }}
+{{- $data := partialCached "astronomy/catalog-data.html" . }}
+<div class="band catalog">
+  <h1>{{ .Title }}</h1>
+  <p class="lead">Select any square for the full photo and details. Black squares are still to come. So far I have {{ $n.messier }} of {{ $n.allMessier }} Messier objects and {{ $n.planets }} of {{ $n.allPlanets }} planets.</p>
+  <form class="controls" id="filters" role="search">
+    <label>Search<input name="q" type="search" placeholder="M57, Orion, galaxy"></label>
+    <label>Status<select name="status"><option value="">All</option><option value="yes">Photographed</option><option value="no">Not yet</option></select></label>
+    <label>Best month<select name="month"><option value="">Any</option>{{ range seq 12 }}{{ $m := dateFormat "January" (printf "2026-%02d-01" .) }}<option>{{ $m }}</option>{{ end }}</select></label>
+    <label>Framing<select name="framing"><option value="">Any</option><option>Fits</option><option>Mosaic</option><option>Tiny</option></select></label>
+  </form>
+  <p id="found" aria-live="polite"></p>
+  <section><h2>Planets</h2>{{ partial "astronomy/cells.html" (dict "list" "planets" "items" $data.planets) }}</section>
+  <section><h2>Messier objects</h2>{{ partial "astronomy/cells.html" (dict "list" "messier" "items" $data.messier) }}</section>
+</div>
+{{ end }}
+{{ define "scripts" }}{{ partial "astronomy/window.html" (partialCached "astronomy/catalog-data.html" .).shots }}{{ end }}

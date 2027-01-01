@@ -1,0 +1,5 @@
+{{- $n := partialCached "astronomy/counts.html" . }}
+<dl class="tally">
+  <div><dt>Messier objects captured</dt><dd>{{ $n.messier }} of {{ $n.allMessier }}</dd></div>
+  <div><dt>Planets captured</dt><dd>{{ $n.planets }} of {{ $n.allPlanets }}</dd></div>
+</dl>

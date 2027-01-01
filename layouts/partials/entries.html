@@ -1,0 +1,13 @@
+{{- /* A dated list of posts or projects. Takes a dict: pages, heading (h2 or h3). */ -}}
+{{- $h := .heading | default "h2" }}
+<ul class="entries">
+  {{- range .pages }}
+  <li>
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format site.Params.dateFormat }}</time>
+    <div>
+      {{ printf "<%s>" $h | safeHTML }}<a href="{{ .Params.externalLink | default .RelPermalink }}">{{ .Title }}</a>{{ printf "</%s>" $h | safeHTML }}
+      {{ with .Description }}<p>{{ . }}</p>{{ end }}
+    </div>
+  </li>
+  {{- end }}
+</ul>

@@ -1,0 +1,6 @@
+# Details shared by every photo. A photo can override any of these in its own `details`.
+# The site leaves out where the photos are taken, and the time zone, on purpose.
+Mount: Meade motorized equatorial mount with go-to
+Telescope: Meade 114EQ, a 114mm f/8 Newtonian reflector (910mm focal length)
+Camera: ZWO ASI585MC color camera, no filter
+Rights: © 2026 John C Hale

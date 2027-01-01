@@ -1,0 +1,13 @@
+{{ define "bodyclass" }}reading{{ end }}
+{{ define "content" }}
+<section class="band">
+  <h1>{{ .Title }}</h1>
+  {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+  <ul class="topics">
+    {{- range site.Taxonomies.categories.Alphabetical }}
+    <li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a> ({{ .Count }})</li>
+    {{- end }}
+  </ul>
+  {{ partial "entries.html" (dict "pages" .Pages) }}
+</section>
+{{ end }}

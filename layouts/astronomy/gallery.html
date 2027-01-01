@@ -1,0 +1,20 @@
+{{ define "title" }}{{ .Title }} · Astronomy · {{ site.Title }}{{ end }}
+{{ define "content" }}
+<section class="band">
+  <h1>{{ .Title }}</h1>
+  <p class="lead">{{ .Params.intro }}</p>
+  <div class="mine">
+    {{- range $i, $photo := site.Data.astronomy.photos }}
+    {{- $img := partial "astronomy/image.html" .image }}
+    <figure class="{{ .size | default "small" }}">
+      <a class="zoom" href="{{ $img.RelPermalink }}" data-list="gallery" data-at="{{ $i }}"><img src="{{ $img.RelPermalink }}" alt="{{ .title }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy"></a>
+      <figcaption><b>{{ .title }}.</b> {{ .date }}. {{ .caption }}</figcaption>
+    </figure>
+    {{- end }}
+  </div>
+</section>
+{{ end }}
+{{ define "scripts" }}
+{{- $shots := slice }}{{ range site.Data.astronomy.photos }}{{ $shots = $shots | append (partial "astronomy/shot.html" .) }}{{ end }}
+{{- partial "astronomy/window.html" (dict "gallery" $shots) }}
+{{ end }}

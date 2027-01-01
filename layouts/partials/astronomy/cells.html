@@ -1,0 +1,21 @@
+{{- /* A grid of Catalog squares. Takes a dict: list (planets or messier), items (each with id, no, name, type, find, month, framing). */ -}}
+<ul class="cells">
+  {{- $list := .list }}
+  {{- range $i, $x := .items }}
+  {{- $photo := partial "astronomy/photo-for.html" .no }}
+  <li data-id="{{ lower .no }}" data-find="{{ lower .find }}" data-status="{{ cond (ne $photo false) "yes" "no" }}" data-month="{{ lower .month }}" data-framing="{{ lower .framing }}">
+    <button class="cell{{ if $photo }} got{{ end }}" data-list="{{ $list }}" data-at="{{ $i }}">
+      <i>
+        {{- with $photo }}
+        {{- $src := "" }}
+        {{- if .thumb }}{{ $src = (partial "astronomy/image.html" .thumb).RelPermalink }}
+        {{- else }}{{ $src = ((partial "astronomy/image.html" .image).Fill "320x320 Center q85").RelPermalink }}{{ end }}
+        <img src="{{ $src }}" alt="">
+        {{- end -}}
+      </i>
+      <b>{{ .no }}</b>{{ with .name }}<span>{{ . }}</span>{{ end }}<span class="type">{{ .type }}</span>
+      {{- if not $photo }}<span class="unseen">Not photographed yet</span>{{ end }}
+    </button>
+  </li>
+  {{- end }}
+</ul>

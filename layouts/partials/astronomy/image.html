@@ -1,0 +1,4 @@
+{{- /* Takes a file name, returns the picture from assets/astronomy/photos/. Stops the build on a wrong name. */ -}}
+{{- $img := resources.Get (printf "astronomy/photos/%s" .) -}}
+{{- if not $img }}{{ errorf "Astronomy picture not found: assets/astronomy/photos/%s" . }}{{ end -}}
+{{- return $img -}}

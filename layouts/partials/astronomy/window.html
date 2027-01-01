@@ -1,0 +1,15 @@
+{{- /* The full-picture window, its data and its script. Takes a dict of named lists of shots. */ -}}
+<dialog id="window" aria-labelledby="w-title">
+  <div class="shot" id="w-shot"></div>
+  <div class="about-shot">
+    <h2 id="w-title"></h2>
+    <p id="w-note"></p>
+    <dl class="quick" id="w-facts"></dl>
+    <div class="buttons"><button id="w-prev">Previous</button><button id="w-next">Next</button><button id="w-close">Close</button><a id="w-link" href="#main">See the goal for this one</a></div>
+    <div class="tech" id="w-tech"><h3>Technical details</h3><dl id="w-rows"></dl></div>
+  </div>
+</dialog>
+<script type="application/json" id="shots">{{ . | jsonify | safeJS }}</script>
+{{- $js := resources.Get "js/astronomy.js" }}
+{{- if not hugo.IsServer }}{{ $js = $js | minify | fingerprint }}{{ end }}
+<script src="{{ $js.RelPermalink }}"{{ with $js.Data.Integrity }} integrity="{{ . }}" crossorigin="anonymous"{{ end }} defer></script>

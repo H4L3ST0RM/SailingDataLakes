@@ -1,0 +1,4 @@
+{{- /* Takes an object (M42, Saturn), returns my photo of it: the first one listed in photos.yaml, or false. */ -}}
+{{- $found := false -}}
+{{- with where site.Data.astronomy.photos "object" . }}{{ $found = index . 0 }}{{ end -}}
+{{- return $found -}}

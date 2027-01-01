@@ -1,0 +1,21 @@
+<header class="top">
+  <a class="brand" href="{{ "/" | relURL }}">{{ site.Title }}</a>
+  <nav aria-label="Main">
+    <ul class="menu">
+      {{- $here := .RelPermalink }}
+      {{- range site.Menus.main.ByWeight }}
+      {{- $url := .URL | relLangURL }}
+      <li><a href="{{ $url }}"{{ if hasPrefix $here $url }} aria-current="{{ if eq $here $url }}page{{ else }}true{{ end }}"{{ end }}>{{ .Name }}</a></li>
+      {{- end }}
+    </ul>
+  </nav>
+</header>
+{{- if eq .Section "astronomy" }}
+{{- $home := site.GetPage "/astronomy" }}
+<nav class="tabs" aria-label="Astronomy">
+  <a href="{{ $home.RelPermalink }}"{{ if eq . $home }} aria-current="page"{{ end }}>Overview</a>
+  {{- range $home.RegularPages.ByWeight }}
+  <a href="{{ .RelPermalink }}"{{ if eq . $ }} aria-current="page"{{ end }}>{{ .Title }}</a>
+  {{- end }}
+</nav>
+{{- end }}

@@ -1,0 +1,64 @@
+# The targets on the Planets page, in page order.
+# A target moves from "Still to shoot" to "Captured" by itself once photos.yaml has a photo of it.
+# extra  optional. More pictures of mine to show beside that photo
+
+- id: saturn
+  name: Saturn
+  type: Gas giant
+  when: Now through February, then October 2027
+  notes:
+    - 17.9″ globe, rings tilted 8°. Measured for December 26, 2026, the night of my first photo.
+    - 3x Barlow, 10–30 ms, several thousand frames. Shoot the moons separately at 0.5–1 s.
+  extra:
+    - image: saturn_mine.jpg
+      alt: Photo of Saturn with three of its moons
+      caption: December 26, 2026, stacked from my 3x clips. Titan above, Dione and Rhea at left. Moons brightened
+        150x.
+
+- id: jupiter
+  name: Jupiter
+  type: Gas giant
+  when: Best February 10, 2027 and the weeks around it
+  notes:
+    - 45″ wide, the biggest and easiest planet.
+    - 3x Barlow, 5–15 ms. Keep each clip under about 2 minutes, because Jupiter spins fast enough to smear.
+
+- id: mars
+  name: Mars
+  type: Rocky planet
+  when: Best February 19, 2027
+  notes:
+    - Only 13.8″ at its best this time, so it stays small.
+    - '3x Barlow, 3–10 ms. The good window is short: roughly late January to mid-March.'
+
+- id: venus
+  name: Venus
+  type: Rocky planet
+  when: January 2027, before sunrise
+  notes:
+    - 24.5″ and half lit on January 4. It shrinks as it moves away from us.
+    - 3x Barlow, 1 ms or less, low gain. Cloud patterns need an ultraviolet filter.
+
+- id: mercury
+  name: Mercury
+  type: Rocky planet
+  when: February 3, 2027, just after sunset
+  notes:
+    - 7.2″ and half lit, only 18° from the Sun.
+    - 3x Barlow, 1–5 ms. Wait until the Sun is fully below the horizon before pointing the scope.
+
+- id: uranus
+  name: Uranus
+  type: Ice giant
+  when: Up now in the evening; best late November 2027
+  notes:
+    - 3.8″ across in late November 2027.
+    - 3x Barlow, 50–100 ms. The win is showing a disk instead of a star.
+
+- id: neptune
+  name: Neptune
+  type: Ice giant
+  when: Early evening now; best late September 2027
+  notes:
+    - 2.4″ across, the smallest planet from here.
+    - 3x Barlow, 100–200 ms. Triton is about magnitude 13.4, so treat it as a bonus.

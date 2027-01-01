@@ -1,0 +1,159 @@
+# The targets on the Deep Sky page, in page order.
+# A target moves from "Still to shoot" to "Captured" by itself once photos.yaml has a photo of it.
+# extra  optional. More pictures of mine to show beside that photo
+
+- id: m42
+  object: M42
+  name: Orion Nebula (M42)
+  when: December to March
+  notes:
+    - Captured. Bright enough to come back to with longer frames.
+    - Mix 1–2 s and 10–15 s frames so the bright center keeps its detail.
+
+- id: m43
+  object: M43
+  name: De Mairan’s Nebula (M43)
+  when: December to March
+  notes:
+    - Part of the same gas cloud as M42, but a dark lane of dust makes it look separate, so it has its own Messier
+      number.
+    - The bright star in the middle lights it up.
+  extra:
+    - image: m43_where.jpg
+      alt: Orion photo with M43 circled below M42
+      caption: The same photo, with M43 circled.
+
+- id: m31
+  object: M31
+  name: Andromeda Galaxy (M31)
+  when: September to January
+  notes:
+    - Three degrees long, about four times wider than my frame.
+    - A camera lens or small wide-field scope is the easier route to the whole galaxy.
+
+- id: dbl
+  name: Double Cluster (NGC 869 and 884)
+  when: October to February
+  notes:
+    - Not a Messier object, but one of the best for short exposures.
+    - 5–10 s frames are plenty. Center between the two clusters.
+
+- id: m57
+  object: M57
+  name: Ring Nebula (M57)
+  when: May to October
+  notes:
+    - Small but surprisingly bright.
+    - In my regular frame it is only about 130 pixels across.
+
+- id: m45
+  object: M45
+  name: Pleiades (M45)
+  when: October to February
+  notes:
+    - Bright stars are easy; the blue haze is not.
+    - Needs dark skies for the haze. There is none in mine yet.
+
+- id: m13
+  object: M13
+  name: Hercules Cluster (M13)
+  when: April to September
+  notes:
+    - The best globular cluster for this scope.
+    - Great with 5–10 s frames, and it fits with room to spare.
+
+- id: m27
+  object: M27
+  name: Dumbbell Nebula (M27)
+  when: June to November
+  notes:
+    - The easiest planetary nebula.
+    - A dual-band nebula filter helps a lot under town lights.
+
+- id: m51
+  object: M51
+  name: Whirlpool Galaxy (M51)
+  when: March to July
+  notes:
+    - The classic spiral, but it needs hours.
+    - No filter helps galaxies. A dark site matters more than anything.
+
+- id: m81
+  object: M81
+  name: Bode’s and Cigar Galaxies (M81, M82)
+  when: February to June
+  notes:
+    - Two galaxies 37′ apart.
+    - Shooting each one alone is easier and looks better.
+
+- id: m8
+  object: M8
+  name: Lagoon Nebula (M8)
+  when: June to September
+  notes:
+    - A bright summer nebula, low in the south.
+    - Shoot when it is due south, at its highest.
+
+- id: m20
+  object: M20
+  name: Trifid Nebula (M20)
+  when: June to September
+  notes:
+    - Pink and blue in one small target.
+    - The blue half needs a dark sky and no nebula filter.
+
+- id: m16
+  object: M16
+  name: Eagle Nebula (M16)
+  when: June to September
+  notes:
+    - Home of the Pillars of Creation.
+    - The pillars span only a few arcminutes, so focus is everything.
+
+- id: m17
+  object: M17
+  name: Omega Nebula (M17)
+  when: June to September
+  notes:
+    - The brightest summer nebula after the Lagoon.
+    - A strong pick for short exposures.
+
+- id: m1
+  object: M1
+  name: Crab Nebula (M1)
+  when: December to March
+  notes:
+    - A star that exploded in 1054.
+    - Mine should be a dim, even glow.
+
+- id: m104
+  object: M104
+  name: Sombrero Galaxy (M104)
+  when: March to June
+  notes:
+    - Small, bright and unmistakable.
+    - One of the easier galaxies to recognize in a short session.
+
+- id: m33
+  object: M33
+  name: Triangulum Galaxy (M33)
+  when: October to January
+  notes:
+    - Large, face-on and very faint.
+    - Save it for a truly dark site.
+
+- id: m101
+  object: M101
+  name: Pinwheel Galaxy (M101)
+  when: March to August
+  notes:
+    - Beautiful, and one of the hardest here.
+    - Needs many hours. Leave it until late in the list.
+
+- id: m11
+  object: M11
+  name: Wild Duck Cluster (M11)
+  when: June to October
+  notes:
+    - A dense cluster in front of the Milky Way.
+    - In my frame it should be a tight knot of stars.

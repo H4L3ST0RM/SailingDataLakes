@@ -1,0 +1,6 @@
+{{- $objects := slice -}}
+{{- range site.Data.astronomy.photos }}{{ with .object }}{{ $objects = $objects | append . }}{{ end }}{{ end -}}
+{{- $objects = uniq $objects -}}
+{{- $messier := len (where site.Data.astronomy.messier "id" "in" $objects) -}}
+{{- $planets := len (where site.Data.astronomy.planets "name" "in" $objects) -}}
+{{- return (dict "messier" $messier "planets" $planets "allMessier" (len site.Data.astronomy.messier) "allPlanets" (len site.Data.astronomy.planets)) -}}

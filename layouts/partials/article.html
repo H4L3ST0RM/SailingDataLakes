@@ -1,0 +1,31 @@
+{{- /* One post, project or plain page such as About. */ -}}
+<article class="article">
+  <header>
+    <h1>{{ .Title }}</h1>
+    {{- if in (slice "posts" "projects") .Section }}
+    <p class="facts">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format site.Params.dateFormat }}</time>
+      <span>{{ .ReadingTime }}-minute read</span>
+      {{- range .GetTerms "categories" }}
+      <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+      {{- end }}
+    </p>
+    {{- end }}
+  </header>
+  <div class="prose">{{ .Content }}</div>
+  {{- if in (slice "posts" "projects") .Section }}
+  <footer>
+    {{- with .GetTerms "tags" }}
+    <p class="tagged">Tags: {{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</p>
+    {{- end }}
+    {{- $page := . }}
+    {{- range .GetTerms "series" }}
+    {{- with first site.Params.maxSeeAlsoItems (where .Pages "RelPermalink" "ne" $page.RelPermalink) }}
+    <h2>More in this series</h2>
+    <ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
+    {{- end }}
+    {{- end }}
+  </footer>
+  {{- end }}
+</article>
+{{ partial "posts/math.html" . }}

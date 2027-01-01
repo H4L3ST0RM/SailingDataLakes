@@ -1,0 +1,8 @@
+{{- /* Takes a photo from photos.yaml, returns what the full-picture window needs, with details in a set order. */ -}}
+{{- $img := partial "astronomy/image.html" .image -}}
+{{- $all := merge site.Data.astronomy.setup (.details | default dict) -}}
+{{- $order := slice "Object" "Other names" "Object type" "Object data" "Position (J2000)" "Date and time" "Mount" "Telescope" "Camera" "Field of view" "Exposure" "File name" "Processing" "Original image size" -}}
+{{- range $label, $value := $all }}{{ if not (in (append "Rights" $order) $label) }}{{ $order = $order | append $label }}{{ end }}{{ end -}}
+{{- $rows := slice -}}
+{{- range $label := append "Rights" $order }}{{ with index $all $label }}{{ $rows = $rows | append (dict "label" $label "value" (string .)) }}{{ end }}{{ end -}}
+{{- return (dict "title" .title "src" $img.RelPermalink "note" (printf "%s. %s" .date .caption) "details" $rows) -}}
